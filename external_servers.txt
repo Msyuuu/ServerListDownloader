@@ -1,0 +1,18 @@
+1:Minecraft Server:mc.thecavern.net:19132:1730739996
+2:Minecraft Server:gamepe.ru:19132:1731011412
+3:Minecraft Server:Craft.pe:19132:1730882899
+4:Minecraft Server:yt.zedarmc.com:19132:1730739994
+5:Minecraft Server:play.valatic.net:19132:1730738092
+6:Minecraft Server:gamesland.me:19132:1730736567
+7:Minecraft Server:play.nethergames.org:19132:1730736899
+8:Minecraft Server:sharpness.gg:19132:1730738574
+9:Minecraft Server:mc.zsmc.us:25565:1730740019
+10:Minecraft Server:hesu.org:19132:1730741555
+11:Minecraft Server:rainermc.net:19132:1730744002
+12:Minecraft Server:play.craftersmc.net:19132:1730806862
+13:Minecraft Server:divinity.adiavi.com:19132:1730742062
+14:Minecraft Server:Zeqa.net:19132:1730834805
+15:Minecraft Server:play.cubewix.fun:19132:1730923954
+16:Minecraft Server #1:s46.minesrv.ru:19132:1731006454
+17:Minecraft Server #2:s47.minesrv.ru:19132:1731006546
+18:Minecraft Server #3:s48.minesrv.ru:19132:1731006585
